@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-yellow: #FFD600;
+  --color-brand-black: #0A0A0A;
+  --color-brand-white: #FFFFFF;
+  --color-brand-surface: #18181B;
+  --color-brand-surface2: #27272A;
+
+  --font-display: 'Bangers', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --border-width-3: 3px;
+  --border-width-4: 4px;
+
+  --shadow-comic: 6px 6px 0px #000000;
+  --shadow-comic-sm: 4px 4px 0px #000000;
+}
+
+body {
+  @apply bg-brand-black text-brand-white font-body;
+}
