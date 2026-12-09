@@ -94,8 +94,6 @@ function Tienda() {
         </HalftoneBackground>
       </header>
 
-      
-
       <main>
         <AnimatePresence mode="wait" onExitComplete={() => window.scrollTo(0, 0)}>
           <motion.div
@@ -197,7 +195,6 @@ function Tienda() {
               </motion.p>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
-                
                 {categories.map((c, i) => (
                   <motion.div
                     key={c.label}
@@ -207,7 +204,7 @@ function Tienda() {
                     viewport={{ once: false, amount: 0.5 }}
                     variants={fadeUp}
                     transition={{ duration: 0.4, delay: (i % 3) * 0.08 }}
-                    whileHover={{ scale: 1.04, rotate: i % 2 === 0 ? -1 : 1}}
+                    whileHover={{ scale: 1.04, rotate: i % 2 === 0 ? -1 : 1 }}
                   >
                     <Link
                       to={`/catalogo?categoria=${c.slug}`}
@@ -219,7 +216,7 @@ function Tienda() {
                         className="p-6 flex flex-col items-center justify-center gap-2 h-32 cursor-pointer
                         group-hover:bg-brand-yellow group-hover:text-black transition-colors duration-300 relative overflow-hidden"
                       >
-                        <div 
+                        <div
                           className="absolute inset-0 bg-halftone opacity-0 group-hover:opacity-25 transition-opacity duration-300 pointer-events-none"
                           style={{ color: '#0A0A0A' }}
                           aria-hidden="true"
@@ -280,12 +277,40 @@ function Tienda() {
                     </p>
                   </div>
                   <div className="relative flex gap-3 flex-wrap">
-                    <span className="font-display text-lg bg-brand-black text-brand-yellow border-4 border-brand-black rounded-md px-4 py-2">
-                      @mellowpop
-                    </span>
-                    <span className="font-display text-lg bg-brand-black text-brand-yellow border-4 border-brand-black rounded-md px-4 py-2">
+                    <a
+                      href="https://www.instagram.com/mellowpopmx/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Instagram de mellowpop"
+                      className="inline-flex items-center gap-2 font-display text-lg bg-brand-black text-brand-yellow border-4 border-brand-black rounded-md px-4 py-2 hover:bg-brand-white hover:text-brand-black transition-colors duration-200 focus-visible:ring-4 focus-visible:ring-brand-black"
+                    >
+                      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                      </svg>
+                      Instagram
+                    </a>
+
+                    <a
+                      href="https://www.facebook.com/mellowpopmx/?locale=es_LA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Facebook de mellowpop"
+                      className="inline-flex items-center gap-2 font-display text-lg bg-brand-black text-brand-yellow border-4 border-brand-black rounded-md px-4 py-2 hover:bg-brand-white hover:text-brand-black transition-colors duration-200 focus-visible:ring-4 focus-visible:ring-brand-black"
+                    >
+                      <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                      </svg>
+                      Facebook
+                    </a>
+
+                    <a
+                      href="mailto:facturamellow@gmail.com"
+                      className="inline-flex items-center gap-2 font-display text-lg bg-brand-black text-brand-yellow border-4 border-brand-black rounded-md px-4 py-2 hover:bg-brand-white hover:text-brand-black transition-colors duration-200 focus-visible:ring-4 focus-visible:ring-brand-black"
+                    >
                       facturamellow@gmail.com
-                    </span>
+                    </a>
                   </div>
                 </ComicPanel>
               </motion.div>
