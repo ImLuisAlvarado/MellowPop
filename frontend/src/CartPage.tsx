@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
-import { API_URL, categoryLabels, type Product } from '../data/products'
+import { API_URL, categoryLabels, type Product } from './data/products'
 
 const input = 'w-full border-4 border-brand-black rounded-md px-3 py-2 bg-white text-black'
 const button = 'border-4 border-brand-black rounded-md px-3 py-1 bg-brand-yellow text-black font-bold'
