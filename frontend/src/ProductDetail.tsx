@@ -56,6 +56,10 @@ export default function Catalog() {
     <div className="min-h-screen bg-[#27272A]">
       <HalftoneBackground dot="black" dotOpacity="opacity-60" fade={false}>
         <section className="max-w-6xl mx-auto px-6 pt-12 pb-32">
+          <div className="mb-6">
+            <BackButton />
+          </div>
+
           <h1 className="font-display text-5xl text-brand-yellow tracking-wide mb-8">Catálogo</h1>
 
           <input
