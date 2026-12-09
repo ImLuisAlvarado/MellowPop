@@ -340,10 +340,33 @@ function Tienda() {
       </main>
 
       <footer className="relative border-t-4 border-brand-black" style={{ background: GRAY_900 }}>
-        <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="font-display text-xl text-brand-yellow">
             mellowpop
           </span>
+
+          <div className="flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/mellowpopmx/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de mellowpop"
+              className="font-display text-sm tracking-wide text-brand-white/80 hover:text-brand-yellow transition-colors"
+            >
+              INSTAGRAM
+            </a>
+            <span className="text-brand-white/30" aria-hidden="true">•</span>
+            <a
+              href="https://www.facebook.com/mellowpopmx/?locale=es_LA"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook de mellowpop"
+              className="font-display text-sm tracking-wide text-brand-white/80 hover:text-brand-yellow transition-colors"
+            >
+              FACEBOOK
+            </a>
+          </div>
+
           <p className="font-body text-sm text-brand-white/60 text-center">
             © 2026 mellowpop. Tienda de cultura pop en físico.
           </p>
