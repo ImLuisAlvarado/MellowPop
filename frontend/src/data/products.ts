@@ -1,19 +1,20 @@
+// En producción la API vive en el mismo dominio; en local, sin variable, se usan datos de ejemplo
 export const API_URL: string | undefined =
   import.meta.env.VITE_API_URL || (import.meta.env.PROD ? window.location.origin : undefined)
-  
+
 export interface Product {
   id: string
   name: string
   slug: string
   description: string
-  price: number | string 
+  price: number | string // Prisma Decimal llega como string
   stock: number
   images: string[]
   category: string
   isFeatured: boolean
   isActive: boolean
   author?: string
-  releaseDate?: string 
+  releaseDate?: string // formato AAAA-MM-DD
 }
 
 export const categoryLabels: Record<string, string> = {
