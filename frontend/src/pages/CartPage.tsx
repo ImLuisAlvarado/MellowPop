@@ -131,8 +131,7 @@ export default function CartPage() {
                   <input name="card" required inputMode="numeric" autoComplete="off" defaultValue="4242 4242 4242 4242" className={field} />
                 </label>
                 <p role="alert" className="text-red-700 text-sm">{error}</p>
-                <div className="flex justify-between items-center gap-3">
-                  <button type="button" onClick={() => setStep('cart')} disabled={step === 'processing'} className="underline">Volver al carrito</button>
+                <div className="flex justify-end items-center gap-3">
                   <button type="submit" disabled={step === 'processing'} className={button}>
                     {step === 'processing' ? 'Procesando…' : `Pagar ${money.format(total)}`}
                   </button>

@@ -62,8 +62,8 @@ export default function Catalog() {
             type="search"
             value={query}
             onChange={(e) => setFilter('q', e.target.value)}
-            placeholder="Buscar por nombre"
-            aria-label="Buscar productos por nombre"
+            placeholder="Buscar por título o autor"
+            aria-label="Buscar productos por título o autor"
             className="w-full md:max-w-md font-body bg-white text-black border-4 border-brand-black rounded-md px-4 py-3 focus:outline-none focus:ring-4 focus:ring-brand-yellow"
           />
 

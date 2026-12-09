@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import ComicPanel from '../components/ComicPanel'
-import { useCart } from '../context/Cart.tsx'
-import { categoryLabels, mockProducts, type Product } from '../data/products'
-import BackButton from '../components/BackButton.tsx'
+import BackButton from '../components/BackButton'
+import { useCart } from '../context/Cart'
+import { API_URL, categoryLabels, mockProducts, type Product } from '../data/products'
 
-const API_URL = import.meta.env.VITE_API_URL
 const money = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' })
 const date = new Intl.DateTimeFormat('es-MX', { dateStyle: 'long', timeZone: 'UTC' })
 
