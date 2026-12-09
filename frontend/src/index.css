@@ -1,7 +1,9 @@
 @import "tailwindcss";
 
+
+
 @theme {
-  --color-brand-yellow: #FFD600;
+  --color-brand-yellow: #f99c00;
   --color-brand-black: #0A0A0A;
   --color-brand-white: #FFFFFF;
   --color-brand-surface: #18181B;
@@ -15,8 +17,26 @@
 
   --shadow-comic: 6px 6px 0px #000000;
   --shadow-comic-sm: 4px 4px 0px #000000;
+  
 }
 
 body {
   @apply bg-brand-black text-brand-white font-body;
+}
+
+.bg-halftone {
+  background-image: radial-gradient(circle, currentColor 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.bg-halftone-yellow {
+  color: var(--color-brand-yellow);
+}
+
+.bg-halftone-dark-yellow {
+  color: var(--color-amber-500);
+}
+
+.bg-halftone-black {
+  color: var(--color-brand-black);
 }
