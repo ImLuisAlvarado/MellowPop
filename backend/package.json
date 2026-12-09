@@ -1,0 +1,21 @@
+{
+  "name": "mellowpop-backend",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "dev": "tsx watch --env-file=.env server.ts",
+    "setup": "tsx --env-file=.env setup.ts",
+    "start": "tsx server.ts",
+    "test": "tsx --test test/api.test.ts"
+
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0",
+    "tsx": "^4.19.0",
+    "zod": "^3.23.8"
+  }
+}
